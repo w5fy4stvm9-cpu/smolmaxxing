@@ -1,3 +1,5 @@
+> **Credit:** This is a copy of the [hyperionaidev](https://github.com/hyperionaidev) project's [smolmaxxing](https://github.com/hyperionaidev/smolmaxxing). All credit goes to the original authors. This copy is being developed further by Hamedo Dev (حميدو ديف). The original MIT license is kept unchanged.
+
 # 🤏 smolmaxxing
 
 <p align="center"><img src="assets/banner.png" alt="smolmaxxing: run the biggest model you can on the smallest hardware you own. 260K to 80B parameters." width="100%"></p>
